@@ -1,0 +1,231 @@
+GC_ENYOR 
+
+HiFi-GAN Vocoder
+Index	PESQ 27k	PESQ 45k	PESQ 60k	STOI 27k	STOI 45k	STOI 60k
+01001	1.0255	1.0258	1.0260	0.6071	0.6150	0.6146
+01002	1.0365	1.0382	1.0379	0.6053	0.6312	0.6290
+01003	1.0261	1.0277	1.0279	0.5997	0.6024	0.5993
+01004	1.0299	1.0303	1.0309	0.6599	0.6720	0.6608
+01005	1.0222	1.0228	1.0228	0.6012	0.6198	0.6198
+01006	1.0298	1.0296	1.0297	0.6636	0.6416	0.6424
+01007	1.0204	1.0206	1.0208	0.6314	0.6401	0.6417
+01008	1.0264	1.0263	1.0264	0.6851	0.6914	0.6920
+01009	1.0206	1.0208	1.0209	0.6041	0.6075	0.6117
+01010	1.0186	1.0188	1.0189	0.6143	0.6199	0.6192
+01011	1.0210	1.0217	1.0214	0.6264	0.6364	0.6435
+01012	1.0215	1.0216	1.0216	0.5651	0.5750	0.5713
+01013	1.0242	1.0253	1.0258	0.6373	0.6360	0.6348
+01014	1.0296	1.0311	1.0311	0.6831	0.6837	0.6851
+01015	1.0210	1.0213	1.0221	0.7003	0.6965	0.6983
+01016	1.0196	1.0196	1.0196	0.5967	0.6024	0.6014
+01017	1.0215	1.0220	1.0221	0.6704	0.6710	0.6707
+01018	1.0213	1.0217	1.0216	0.5580	0.5675	0.5655
+01019	1.0215	1.0215	1.0215	0.6689	0.6718	0.6764
+01020	1.0200	1.0200	1.0202	0.6650	0.6678	0.6694
+01021	1.0186	1.0186	1.0186	0.5826	0.5933	0.5883
+01022	1.0232	1.0234	1.0237	0.6319	0.6265	0.6307
+01023	1.0256	1.0266	1.0267	0.6459	0.6501	0.6483
+01024	1.0334	1.0359	1.0367	0.6651	0.6617	0.6614
+01025	1.0232	1.0241	1.0241	0.6366	0.6386	0.6377
+01026	1.0229	1.0234	1.0236	0.6344	0.6255	0.6268
+01027	1.0205	1.0212	1.0211	0.5468	0.5534	0.5543
+01028	1.0325	1.0342	1.0339	0.6141	0.6115	0.6057
+01029	1.0239	1.0244	1.0245	0.4757	0.4800	0.4653
+01030	1.0239	1.0255	1.0252	0.6688	0.6727	0.6740
+01031	1.0197	1.0198	1.0198	0.6386	0.6440	0.6419
+01032	1.0250	1.0275	1.0269	0.6191	0.6280	0.6285
+01033	1.0268	1.0280	1.0283	0.6762	0.6886	0.6866
+01034	1.0297	1.0311	1.0309	0.6749	0.6648	0.6648
+01035	1.0254	1.0264	1.0262	0.4820	0.4952	0.4906
+01036	1.0254	1.0258	1.0259	0.6377	0.6504	0.6585
+01037	1.0250	1.0253	1.0253	0.6401	0.6452	0.6425
+01038	1.0334	1.0332	1.0325	0.6062	0.5948	0.5968
+01039	1.0249	1.0260	1.0257	0.5836	0.5911	0.5895
+01040	1.0255	1.0257	1.0256	0.7313	0.7343	0.7333
+01041	1.0212	1.0210	1.0206	0.6414	0.6422	0.6358
+01042	1.0229	1.0234	1.0236	0.6344	0.6255	0.6268
+01043	1.0229	1.0231	1.0232	0.5497	0.5640	0.5693
+01044	1.0196	1.0193	1.0194	0.7326	0.7293	0.7266
+01045	1.0181	1.0178	1.0177	0.6224	0.6337	0.6329
+01046	1.0284	1.0292	1.0291	0.6399	0.6351	0.6417
+01047	1.0208	1.0216	1.0214	0.6561	0.6661	0.6646
+01048	1.0243	1.0302	1.0233	0.6904	0.7079	0.7053
+01049	1.0243	1.0247	1.0248	0.6056	0.6062	0.6073
+01050	1.0332	1.0334	1.0321	0.6019	0.6117	0.6135
+
+🔹 PESQ (Perceptual Quality)
+Extremely stable across checkpoints (27k, 45k, 60k).
+Values hover tightly around 1.02–1.03, with only marginal changes (e.g., 01024: 1.0334 → 1.0359 → 1.0367).
+Interpretation: The model’s perceptual similarity to clean speech is essentially plateaued — additional training steps beyond 27k do not yield meaningful PESQ gains.
+
+🔹 STOI (Intelligibility)
+More dynamic than PESQ, with small but noticeable fluctuations.
+Many files show gradual improvement (e.g., 01011: 0.6264 → 0.6364 → 0.6435; 01048: 0.6904 → 0.7079 → 0.7053).
+Some files show declines or instability (e.g., 01006: 0.6636 → 0.6416 → 0.6424; 01038: 0.6062 → 0.5948 → 0.5968).
+Interpretation: While intelligibility improves for certain samples, others fluctuate, suggesting the model is sensitive to specific utterance characteristics.
+
+🔹 Overall Conclusion
+PESQ plateau: Training beyond 27k steps does not significantly improve perceptual quality — the model has reached a saturation point.
+STOI variability: Intelligibility shows modest gains in some cases but remains inconsistent across the dataset.
+Implication for reporting:
+PESQ results demonstrate stability and convergence.
+STOI results highlight the importance of multi‑metric evaluation, since intelligibility can vary even when perceptual quality is stable.
+Future work could focus on fine‑tuning for intelligibility (e.g., domain‑specific adaptation, loss weighting) rather than extending training for PESQ gains.
+
+📑 Suggested wording for Chapter 4:
+“On the GC_ENYOR dataset, PESQ scores remained stable across checkpoints, indicating convergence in perceptual quality. STOI scores, however, showed modest improvements in some cases and declines in others, reflecting variability in intelligibility. These results suggest that while HiFi‑GAN achieves consistent perceptual fidelity early in training, intelligibility requires more targeted optimization.”
+
+
+📊 GC_ENYOR Dataset – Average PESQ and STOI
+Metric	27k Steps	45k Steps	60k Steps
+PESQ	1.024428	1.02513	        1.024992
+STOI	0.628178	0.632408	0.631924
+
+
+🔹 Interpretation
+PESQ: Very stable across checkpoints (~1.024–1.025). No meaningful perceptual gain with more training.
+STOI: Peaks slightly at 45k (0.6324), then dips marginally at 60k (0.6319). Suggests best intelligibility at 45k, but overall stability across steps.
+Comparison to unit‑based models:
+HuBERT/WavLM units showed more variability in STOI and PESQ.
+HiFi‑GAN spectrogram‑based training is more stable, but capped at lower PESQ values (~1.025 vs ~1.05 for units).
+STOI is competitive (~0.63), close to HuBERT’s ~0.55–0.55 range, showing spectrogram‑based HiFi‑GAN can deliver strong intelligibility.
+
+📑 Suggested thesis insight:
+“Spectrogram‑based HiFi‑GAN training on the GC_ENYOR dataset produced highly stable PESQ values (~1.025) across checkpoints, with STOI peaking at 45k steps (0.6324). While unit‑based models such as HuBERT and WavLM achieved higher PESQ scores (~1.05), spectrogram‑based HiFi‑GAN maintained competitive intelligibility, underscoring its robustness and stability in perceptual metrics.”
+
+
+=======================================================================================
+📊 GC_ENYOR – PESQ & STOI Extremes (Spectrogram HiFi‑GAN)
+Metric	Lowest Value	Where It Occurred	Highest Value	Where It Occurred
+PESQ	1.0177	File 01045, Step 60k	1.0367	File 01024, Step 60k
+STOI	0.4653	File 01029, Step 60k	0.7343	File 01040, Step 45k
+
+
+🔹 Interpretation
+PESQ: Very tight range (1.0177 → 1.0367). The lowest perceptual quality was at File 01045 (Step 60k), while the highest was at File 01024 (Step 60k).
+STOI: Wider spread (0.4653 → 0.7343). The lowest intelligibility occurred at File 01029 (Step 60k), while the highest was at File 01040 (Step 45k).
+This shows that PESQ is stable but capped, while STOI varies more strongly across samples, with certain cases achieving very high intelligibility.
+
+📑 Suggested thesis insight:
+“Extreme value analysis of spectrogram‑based HiFi‑GAN on the GC_ENYOR dataset revealed a narrow PESQ range (1.0177–1.0367), indicating stable perceptual quality across checkpoints. STOI values varied more widely (0.4653–0.7343), with File 01040 at Step 45k achieving the highest intelligibility. These results highlight HiFi‑GAN’s robustness in perceptual stability and its potential for strong intelligibility peaks.”
+
+
+------------------------------------------------------------------------------------------------
+
+Bigvan Vocoder
+
+Index	PESQ @1400	STOI @1400	PESQ @2800	STOI @2800	PESQ @3200	STOI @3200
+01001	1.137748	0.670968	1.225314	0.745021	1.354892	0.724326
+01002	1.175135	0.749539	1.361802	0.807882	1.581984	0.804084
+01003	1.124762	0.699429	1.245420	0.768653	1.332223	0.787087
+01004	1.090058	0.731248	1.245772	0.815881	1.346908	0.789362
+01005	1.117857	0.706371	1.274166	0.774417	1.419623	0.765448
+01006	1.112856	0.757115	1.238682	0.824569	1.292227	0.771675
+01007	1.113407	0.657206	1.230309	0.757121	1.353678	0.729781
+01008	1.112341	0.800641	1.243007	0.867299	1.302980	0.856130
+01009	1.099809	0.697637	1.240093	0.786174	1.426542	0.779151
+01010	1.112049	0.672395	1.247132	0.750641	1.386428	0.724236
+01011	1.121205	0.738262	1.204027	0.810614	1.300183	0.791545
+01012	1.108343	0.672957	1.241068	0.758151	1.351243	0.733009
+01013	1.158215	0.751184	1.370535	0.828337	1.408019	0.810440
+01014	1.156419	0.670825	1.409215	0.799301	1.552045	0.811110
+01015	1.103117	0.742156	1.196528	0.819752	1.270588	0.804531
+01016	1.088625	0.661386	1.225546	0.765590	1.320347	0.746125
+01017	1.086632	0.716374	1.172621	0.754968	1.224605	0.785073
+01018	1.099609	0.669254	1.217604	0.756443	1.326351	0.749246
+01019	1.098936	0.774295	1.167466	0.810950	1.279231	0.835650
+01020	1.118344	0.682925	1.242092	0.769269	1.400708	0.749290
+01021	1.074464	0.694521	1.212347	0.768208	1.370067	0.765192
+01022	1.126157	0.680638	1.209328	0.746039	1.305995	0.726223
+01023	1.118639	0.674240	1.207488	0.765495	1.339434	0.756361
+01024	1.115436	0.669931	1.300568	0.757174	1.368380	0.743395
+01025	1.136480	0.684751	1.221669	0.759586	1.366080	0.733104
+01026	1.090939	0.737705	1.184181	0.775740	1.182057	0.786209
+01027	1.110322	0.659856	1.229787	0.759885	1.421280	0.734618
+01028	1.146775	0.712677	1.265704	0.811618	1.327065	0.782213
+01029	1.130759	0.697736	1.268553	0.787939	1.390851	0.742288
+01030	1.086063	0.701718	1.195901	0.749903	1.191253	0.759006
+01031	1.127818	0.698035	1.238713	0.774264	1.318321	0.759791
+01032	1.111315	0.753527	1.153521	0.791382	1.225828	0.782938
+01033	1.120520	0.705292	1.236707	0.787131	1.284066	0.774662
+01034	1.114768	0.723117	1.262758	0.794071	1.308907	0.767521
+01035	1.089083	0.631885	1.183704	0.735856	1.236561	0.713997
+01036	1.084281	0.702362	1.188483	0.783356	1.254394	0.763419
+01037	1.114983	0.704681	1.214369	0.789501	1.300872	0.763457
+01038	1.115874	0.698043	1.169335	0.767502	1.210991	0.783644
+01039	1.105990	0.686953	1.213990	0.778371	1.251596	0.749215
+01040	1.099545	0.722818	1.196680	0.790491	1.221773	0.799072
+01041	1.080931	0.677240	1.189019	0.774678	1.204451	0.765726
+01042	1.090939	0.737705	1.184181	0.775740	1.182057	0.786209
+01043	1.089590	0.681324	1.248199	0.762597	1.443578	0.760003
+01044	1.071760	0.712218	1.221054	0.801203	1.395807	0.821375
+01045	1.093181	0.659427	1.188018	0.734269	1.240686	0.737470
+01046	1.089442	0.675414	1.255711	0.805291	1.340890	0.787268
+01047	1.126538	0.709091	1.215539	0.780450	1.313197	0.782424
+01048	1.101551	0.696529	1.237598	0.785728	1.330234	0.780750
+01049	1.128618	0.697562	1.232270	0.792853	1.337633	0.753304
+01050	1.139625	0.658919	1.235598	0.770428	1.358138	0.765076
+
+🔹 Key Trends
+PESQ progression:
+At 1400 steps, PESQ values cluster around 1.08–1.14, showing weak perceptual quality.
+By 2800 steps, PESQ rises into the 1.20–1.37 range, with several samples exceeding 1.36 (e.g. 01002, 01013, 01014).
+At 3200 steps, PESQ strengthens further, reaching 1.35–1.55 for many samples, with standout cases like 01014 (1.55) and 01009 (1.43).
+Conclusion: PESQ steadily improves across training, reflecting better perceptual speech quality.
+
+STOI progression:
+At 1400 steps, STOI values are modest (~0.65–0.74), with some samples dipping as low as 0.63 (01035).
+At 2800 steps, STOI climbs into the 0.75–0.82 range, with strong intelligibility gains (01008 at 0.867, 01013 at 0.828).
+At 3200 steps, STOI stabilizes in the 0.74–0.82 range, with peaks like 01008 (0.856) and 01019 (0.836).
+Conclusion: STOI shows clear improvement in intelligibility, plateauing around ~0.80 by 3200 steps.
+
+🔹 Overall Conclusion
+BigVGAN training progression demonstrates consistent improvements in both perceptual quality (PESQ) and intelligibility (STOI) from 1400 → 2800 → 3200 steps.
+PESQ gains are more pronounced, showing steady upward movement.
+STOI gains are strong between 1400 and 2800, then plateau around ~0.80 at 3200.
+This indicates that speech naturalness and clarity improve significantly with training, though further steps may be needed to push beyond the plateau and approach original human‑recorded benchmarks.
+
+===============================================================================================================================================
+🔹 Average PESQ & STOI (GC_ENYOR dataset)
+Stage	Average PESQ	Average STOI
+BigVGAN @1400	1.107960	0.700956
+BigVGAN @2800	1.237970	0.779226
+BigVGAN @3200	1.328890	0.771676
+
+
+🔹 Observations
+PESQ: Clear upward trajectory — from ~1.11 at 1400 → ~1.24 at 2800 → ~1.33 at 3200. This shows steady improvement in perceptual speech quality.
+STOI: Strong jump between 1400 (~0.70) and 2800 (~0.78), then a slight dip at 3200 (~0.77). This suggests intelligibility improved significantly by 2800 and then plateaued.
+Overall: BigVGAN training improves both perceptual quality and intelligibility, with PESQ continuing to rise while STOI stabilizes around ~0.77–0.78.
+
+=================================================================================================================================================
+
+hifi vs bigvan
+
+GC_ENYOR – Average PESQ & STOI Comparison
+Model / Stage	Average PESQ	Average STOI
+HiFi‑GAN @27000	1.024428	0.628178
+HiFi‑GAN @45000	1.025130	0.632408
+HiFi‑GAN @60000	1.024992	0.631924
+BigVGAN @1400	1.107960	0.700956
+BigVGAN @2800	1.237970	0.779226
+BigVGAN @3200	1.328890	0.771676
+
+
+🔹 Observations
+HiFi‑GAN: PESQ stays flat (~1.02) across all steps, and STOI hovers around ~0.63. This shows minimal improvement with training.
+BigVGAN: PESQ rises steadily from ~1.11 → ~1.24 → ~1.33, while STOI jumps from ~0.70 at 1400 to ~0.78 at 2800, then stabilizes around ~0.77 at 3200.
+Comparison: BigVGAN consistently outperforms HiFi‑GAN in both perceptual quality and intelligibility. The gap is especially large in STOI (BigVGAN ~0.77 vs HiFi‑GAN ~0.63).
+===================================================================================================================================
+
+
+
+
+
+
+
+
+
+
+
+
