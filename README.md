@@ -1,2 +1,2 @@
-The contents of this repo are the generated test samples of GC_ENYOR dataset on the finetuned bigvgan vocoder. 
-It also contains the generated samples during training (@3200 steps) as available on the Tensorboard and corresponding reference audios for comparison.
+The contents of this repo are generated test samples from the GC_ENYOR (Now BENYO-S2ST-Corpus-R1-2026) dataset using the fine-tuned BigVGAN vocoder. 
+It also contains the generated samples from training (@3200 steps), as available on TensorBoard, along with the corresponding reference audio for comparison.
